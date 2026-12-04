@@ -8,7 +8,7 @@
 
 *A free, open-source resource grounded in behavioural economics and small business research*
 
-Compiled by Danielle Eve · 2025
+Compiled by Dani Eve · 2025
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -183,7 +183,7 @@ More questions? See the [Full FAQ](FAQ.md)
 
 ## Credits & Acknowledgments
 
-**Created by:** Danielle Eve
+**Created by:** Dani Eve
 
 **Research Sources:** 20+ studies from Wharton Business School, Bain & Company, Harvard Business Review, BrightLocal, McKinsey, and other authoritative institutions. Full references in the toolkit.
 
@@ -198,12 +198,12 @@ More questions? See the [Full FAQ](FAQ.md)
 This work is licensed under [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/)
 
 **You are free to:**
-- ✅ Share — copy and redistribute
-- ✅ Adapt — remix, transform, build upon
+- ✅ Share: copy and redistribute
+- ✅ Adapt: remix, transform, build upon
 
 **Under these terms:**
-- 📝 Attribution — Must credit Danielle Eve
-- 🔄 ShareAlike — Must use same license for derivatives
+- 📝 Attribution: Must credit Dani Eve
+- 🔄 ShareAlike: Must use same license for derivatives
 - 🚫 No additional restrictions
 
 ---
@@ -233,7 +233,7 @@ If this resource helps you, please share it with others who might benefit:
 
 ## Acknowledgment
 
-**Visibility is care—and our communities thrive when small businesses stay alive.**
+**Visibility is care, and our communities thrive when small businesses stay alive.**
 
 This toolkit exists to help practitioners build sustainable, community-centred practices. Your success strengthens the local economy and keeps the human economy alive.
 

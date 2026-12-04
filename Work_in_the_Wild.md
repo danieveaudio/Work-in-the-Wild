@@ -2,7 +2,7 @@
 ** Connected & AI-Ready Edition: For independent practitioners, studios, and community-based businesses
 **
 
-Compiled by Danielle Eve · 2025
+Compiled by Dani Eve · 2025
 
 ---
 
@@ -116,7 +116,7 @@ These actions can be completed in 2-3 hours total and typically produce visible 
 > 
 > I realized it's been a few months since we've connected. I wanted to check in and see how you're doing.
 > 
-> If you'd like to book again, I have [specific availability], but no pressure—just wanted you to know I'm thinking of you.
+> If you'd like to book again, I have [specific availability], but no pressure, just wanted you to know I'm thinking of you.
 > 
 > [Your name]
 
@@ -140,7 +140,7 @@ These actions can be completed in 2-3 hours total and typically produce visible 
 **Email template:**
 > Hi [Name],
 > 
-> I'm [your name] at [business]. I've noticed we serve similar clients in [neighbourhood]—I work with [clientele] and focus on [outcome].
+> I'm [your name] at [business]. I've noticed we serve similar clients in [neighbourhood], I work with [clientele] and focus on [outcome].
 > 
 > Would you be interested in a simple cross-promotion? For example, we could each mention the other in our next newsletter or do a small collaborative giveaway.
 > 
@@ -170,7 +170,7 @@ Clarify three things in one sentence:
 ### behavioural Mechanism → Economic Effect
 **Familiarity Bias + Consistency Bias:** Repetition of clear, specific language builds trust. When clients can predict your tone and values, they convert faster and stay longer.
 
-**ROI Logic:** Even a modest 8-12% increase in brand recognition typically correlates with 15-25% higher retention and 40-70% higher lifetime value (these ranges vary widely by industry—professional services see higher LTV impact than retail).
+**ROI Logic:** Even a modest 8-12% increase in brand recognition typically correlates with 15-25% higher retention and 40-70% higher lifetime value (these ranges vary widely by industry, professional services see higher LTV impact than retail).
 
 ### Operational Leverage
 Write your one-sentence positioning and use it everywhere:
@@ -200,8 +200,8 @@ This framework organizes all marketing activities into three categories based on
 
 | Tier | Action | behavioural Mechanism | Economic ROI | Operational Leverage |
 |------|--------|---------------------|--------------|---------------------|
-| **Presence** | Analog visibility (flyers, cards, local mentions) | Mere-Exposure Effect—people trust what they see repeatedly | Near-zero marginal cost; anchors brand offline | Batch print quarterly; rotate QR codes |
-| **Proof** | Digital reputation (Google Business Profile, reviews, testimonials) | Social Proof + Reciprocity—gratitude drives referrals | Each review typically correlates with 1-2% visibility lift in local search[^4]; reviews reduce customer acquisition cost by 60-75% vs. paid ads[^5] | Automate review requests through practice management software |
+| **Presence** | Analog visibility (flyers, cards, local mentions) | Mere-Exposure Effect: people trust what they see repeatedly | Near-zero marginal cost; anchors brand offline | Batch print quarterly; rotate QR codes |
+| **Proof** | Digital reputation (Google Business Profile, reviews, testimonials) | Social Proof + Reciprocity: gratitude drives referrals | Each review typically correlates with 1-2% visibility lift in local search[^4]; reviews reduce customer acquisition cost by 60-75% vs. paid ads[^5] | Automate review requests through practice management software |
 | **Personality** | Humanized content (short video + personal email notes) | Relatability creates emotional safety → booking behaviour | Higher conversion for audiences over 40 when tone is personal, not overly polished | Record 3 clips in one session; schedule weekly |
 
 ### Detailed Breakdown
@@ -215,7 +215,7 @@ This framework organizes all marketing activities into three categories based on
 - Local event sponsorships (little league, community festivals)
 - Door hangers or postcards to neighbouring businesses
 
-**Why it matters:** The Mere-Exposure Effect (a well-documented psychological principle) shows that repeated exposure to a stimulus increases positive feelings toward it—even without conscious awareness. Physical presence creates familiarity before the first conversation happens.
+**Why it matters:** The Mere-Exposure Effect (a well-documented psychological principle) shows that repeated exposure to a stimulus increases positive feelings toward it, even without conscious awareness. Physical presence creates familiarity before the first conversation happens.
 
 **Cost structure:** $50-150 for quarterly batch printing. Near-zero ongoing cost.
 
@@ -257,7 +257,7 @@ This framework organizes all marketing activities into three categories based on
 
 **Content types:**
 - 30-60 second video tips (smartphone quality is fine)
-- Personal email newsletters (not promotional—educational or story-driven)
+- Personal email newsletters (not promotional, educational or story-driven)
 - Behind-the-scenes content (your space, your process, your philosophy)
 - Client success stories (with permission)
 
@@ -266,7 +266,7 @@ This framework organizes all marketing activities into three categories based on
 **Format guidelines:**
 - Keep it conversational, not scripted
 - Focus on one idea per piece
-- Don't worry about production value—authenticity matters more
+- Don't worry about production value, authenticity matters more
 - Batch-create content (3-4 pieces in one session)
 
 **ROI observation:** Personal, unpolished content often outperforms professional marketing for local service businesses, particularly for audiences over 40 who value authenticity over polish.
@@ -275,19 +275,19 @@ This framework organizes all marketing activities into three categories based on
 
 ### 90-Day Implementation Plan
 
-**Month 1: Foundation—Presence + Proof**
+**Month 1: Foundation: Presence + Proof**
 - Week 1: Complete Google Business Profile optimization
 - Week 2: Design and print 200 business cards with QR code
 - Week 3: Set up automated review request (after appointment via email/text)
 - Week 4: Distribute cards to 5 local businesses; post 3 GBP updates
 
-**Month 2: Momentum—Proof + Personality**
+**Month 2: Momentum: Proof + Personality**
 - Week 1: Collect 3 written testimonials from happy clients
 - Week 2: Record 3 short video tips (batch session)
 - Week 3: Send first personal email to client list
 - Week 4: Post 1 video; respond to all reviews; update GBP
 
-**Month 3: Rhythm—All Three Tiers**
+**Month 3: Rhythm: All Three Tiers**
 - Week 1: Print new flyers for community boards
 - Week 2: Post video #2; send client reactivation emails
 - Week 3: Collaborate with 1 partner business
@@ -516,20 +516,20 @@ Build mutual visibility loops with 2-5 allied businesses where your audiences ov
 
 ### Partnership Outreach Template
 ```
-Subject: Collaboration idea—[Your Business] + [Their Business]
+Subject: Collaboration idea: [Your Business] + [Their Business]
 
 Hi [Name],
 
 I'm [Your Name], and I run [Your Business] in [Location]. I've been following your work at [Their Business] and really appreciate [specific thing you admire].
 
-I think our clients overlap significantly—I primarily work with [describe clientele], helping them [outcome you provide].
+I think our clients overlap significantly, I primarily work with [describe clientele], helping them [outcome you provide].
 
 Would you be open to exploring a simple collaboration? Some ideas:
 • Mutual newsletter feature
 • Shared community workshop
 • Referral partnership
 
-No pressure—just wanted to reach out and see if you'd be interested in connecting.
+No pressure, just wanted to reach out and see if you'd be interested in connecting.
 
 Best,
 [Your Name]
@@ -607,7 +607,7 @@ Instead of trying to do all marketing yourself, create a part-time "connector" r
 
 **Community Connector (Part-Time)**
 
-We're looking for a warm, organized person to help [Business Name] deepen our community roots. This isn't a traditional marketing role—it's about relationship-building and storytelling.
+We're looking for a warm, organized person to help [Business Name] deepen our community roots. This isn't a traditional marketing role, it's about relationship-building and storytelling.
 
 **You'll spend your time:**
 - Collecting client success stories (with permission) and sharing them
@@ -740,13 +740,13 @@ Host recurring, low-stress events that demonstrate competence, build community, 
 | January | Workshop | [Your topic] | None or 1 | 12-15 |
 | February | Open Hours | Drop-in consults | None | 6-8 |
 | March | Theme Week | [Awareness month tie-in] | 2-3 partners | 20-30 social |
-| April | Rest/Plan | — | — | — |
+| April | Rest/Plan | - | - | - |
 | May | Partner Pop-Up | Joint event | 3-4 partners | 25-40 |
 | June | Workshop | [Your topic] | None or 1 | 12-15 |
-| July | Rest/Plan | — | — | — |
+| July | Rest/Plan | - | - | - |
 | August | Open Hours | Drop-in consults | None | 6-8 |
 | September | Theme Week | [Seasonal topic] | 2-3 partners | 20-30 social |
-| October | Rest/Plan | — | — | — |
+| October | Rest/Plan | - | - | - |
 | November | Partner Pop-Up | Joint event | 3-4 partners | 25-40 |
 | December | Appreciation | Client thank-you event | None | Current clients |
 
@@ -939,7 +939,7 @@ My tech comfort: [BEGINNER/INTERMEDIATE/ADVANCED]
 ## 12. Pricing for Sustainability
 
 ### The Problem
-Most independent practitioners undercharge. This isn't humility—it's a business sustainability threat that limits your capacity to serve and grow.
+Most independent practitioners undercharge. This isn't humility, it's a business sustainability threat that limits your capacity to serve and grow.
 
 ### Core Principle
 Your pricing should allow you to:
@@ -958,7 +958,7 @@ Your pricing should allow you to:
 
 **How to use it:**
 - Always present highest-tier option first
-- Make your premium package visible (even if few people buy it—it makes your standard package seem more reasonable)
+- Make your premium package visible (even if few people buy it, it makes your standard package seem more reasonable)
 - Never lead with your cheapest option
 
 **Example structure:**
@@ -1079,7 +1079,7 @@ I wanted to give you advance notice that I'm updating my pricing starting [Date]
 
 Over the past year, I've invested significantly in [training/tools/capacity] to serve clients even better. As a result, my rates will be adjusting to [new structure].
 
-For current clients: You'll stay at your current rate through [Date]—my way of thanking you for your ongoing trust.
+For current clients: You'll stay at your current rate through [Date], my way of thanking you for your ongoing trust.
 
 For new bookings after [Date]: [New pricing structure]
 
@@ -1102,7 +1102,7 @@ If you have any questions, I'm happy to discuss. Thank you for being part of my 
 **Reality:** You're already providing value. Charging appropriately allows you to serve better (less rushed, more present).
 
 **Fear:** "Someone else charges less"  
-**Reality:** There will always be someone cheaper. You're not competing on price—you're competing on value, relationship, and outcomes.
+**Reality:** There will always be someone cheaper. You're not competing on price, you're competing on value, relationship, and outcomes.
 
 ---
 
@@ -1185,7 +1185,7 @@ Thank you for sharing your feedback. I'm sorry your experience didn't meet expec
 #### Scenario 3: Referral Source Dries Up
 
 **Immediate actions:**
-1. Reach out to the referral source: "I noticed fewer referrals lately—everything okay?"
+1. Reach out to the referral source: "I noticed fewer referrals lately, everything okay?"
 2. Thank them for past referrals specifically
 3. Ask if anything has changed or if there's anything you can do to support them
 
@@ -1243,7 +1243,7 @@ Thank you for sharing your feedback. I'm sorry your experience didn't meet expec
 #### Scenario 6: Platform Algorithm Change (Google, Instagram, etc.)
 
 **Immediate actions:**
-1. Don't chase the algorithm—focus on owned channels (email, direct relationships)
+1. Don't chase the algorithm, focus on owned channels (email, direct relationships)
 2. Diversify presence across multiple platforms
 3. Invest in relationship depth over reach
 
@@ -1580,7 +1580,7 @@ _____________________________________________________________________
 **Sliding Scale Guidelines:**
 - Be clear about what qualifies (income, family size, circumstances)
 - Publish ranges: "Standard rate $150 / Sliding scale $90-120"
-- Don't require "proof"—trust your clients
+- Don't require "proof", trust your clients
 - Budget for 10-20% of spots at reduced rates
 
 **Communication about sliding scale:**
@@ -1610,7 +1610,7 @@ _____________________________________________________________________
 
 **Community-centered approaches:**
 - Partner with community organizations
-- Attend community events (don't just sponsor—show up)
+- Attend community events (don't just sponsor, show up)
 - Offer services in community spaces
 - Build relationships before asking for business
 
@@ -1682,7 +1682,7 @@ If this resource helped you build your practice or strengthen your community pre
 
 This toolkit represents over a decade of research, hands-on work, and synthesis of frameworks specifically designed for independent practitioners and community-based businesses.
 
-**Visibility is care—and our communities thrive when small businesses stay alive.**
+**Visibility is care, and our communities thrive when small businesses stay alive.**
 
 👉 **Support ongoing updates and specialized editions:** [https://ko-fi.com/danieve](https://ko-fi.com/danieve)
 
@@ -1695,7 +1695,7 @@ This toolkit represents over a decade of research, hands-on work, and synthesis 
 ---
 
 **Version:** 3.1 Enhanced (October 2025)  
-**Compiled by:** Danielle Eve  
+**Compiled by:** Dani Eve  
 **License:** Free to use personally. Please credit if sharing publicly or adapting for commercial use.  
 **Updates:** Check Ko-fi page quarterly for refined editions and niche-specific versions.
 
@@ -1709,7 +1709,7 @@ Thank you for strengthening the trust loops in your corner of the world.
 
 ## References & Research Sources
 
-This toolkit's recommendations and ROI estimates are based on the following research sources. All statistics represent industry averages and typical ranges—your results may vary.
+This toolkit's recommendations and ROI estimates are based on the following research sources. All statistics represent industry averages and typical ranges, your results may vary.
 
 ### Online Reviews & Local Search
 
@@ -1780,7 +1780,7 @@ This toolkit's recommendations and ROI estimates are based on the following rese
 
 All statistics in this toolkit represent:
 - **Aggregated data** from multiple studies across different business types and market sizes
-- **Typical ranges** rather than guarantees—individual results vary widely
+- **Typical ranges** rather than guarantees, individual results vary widely
 - **Directional guidance** for decision-making, not precise predictions
 - **2020-2025 timeframe** data, primarily from 2023-2025 sources
 
@@ -1806,13 +1806,13 @@ When applying these benchmarks to your business:
 ### Why did you make this free?
 From the creator: "I don't want to gate keep this information anymore. I want more people to be able to do this. Community health matters more than monetizing every resource."
 
-This toolkit is built on the philosophy that **visibility is community care**—when small businesses thrive, communities thrive.
+This toolkit is built on the philosophy that **visibility is community care**, when small businesses thrive, communities thrive.
 
 ### Can I really use this without paying anything?
 Absolutely. Download it, implement it, share it. No strings attached.
 
 ### What if I want to support this work?
-If the resource helps your practice and you have the resources, you can [support ongoing updates on Ko-fi](https://ko-fi.com/danieve). But it's always optional—this will never be behind a paywall.
+If the resource helps your practice and you have the resources, you can [support ongoing updates on Ko-fi](https://ko-fi.com/danieve). But it's always optional, this will never be behind a paywall.
 
 ---
 
@@ -1868,7 +1868,7 @@ Yes. Every major ROI claim is backed by research from:
 All citations are included with links in the References section.
 
 ### Will these numbers work for me?
-The statistics represent **industry averages and typical ranges**—not guarantees. Your results will vary based on:
+The statistics represent **industry averages and typical ranges**, not guarantees. Your results will vary based on:
 - Your industry
 - Your market size
 - Your competition
@@ -1903,7 +1903,7 @@ Yes, **with attribution**. You can:
 
 **You cannot:**
 - ❌ Sell it as your own proprietary material
-- ❌ Remove the attribution to Danielle Eve
+- ❌ Remove the attribution to Dani Eve
 - ❌ Make adaptations proprietary (must remain open)
 
 See the LICENSE file for full details.
@@ -2131,7 +2131,7 @@ All corrections appreciated!
 - **Emergency:** This is a free resource, so no emergency support
 
 ### Can you review my marketing plan?
-I have a "borrow my brain" option for paid commissions, but always try these first:
+I have a "borrow my brain" option for personalized help, but always try these first:
 - Use the self-assessment tool
 - Use the AI prompts for personalized guidance
 - Post in GitHub Discussions for community feedback
@@ -2139,13 +2139,13 @@ I have a "borrow my brain" option for paid commissions, but always try these fir
 
 ### Can I hire you for personalized help?
 
-Yes! While the resource is always free, I offer **"Borrow My Brain"** strategy sessions for those who want personalized guidance.
+Yes! While the resource is always free, I offer **Borrow My Brain**, business strategy that fits your brain, for those who want personalized guidance.
 
-**What you get:** 90 minutes of strategic ideation on YOUR specific challenge. I ask probing questions, help you think differently, and bring pattern recognition from 14 years of strategy work.
+**What you get:** I research your business before we meet, then 90 minutes of strategic ideation on YOUR specific challenge. I ask probing questions, change the view by showing you several different pictures of what could be, and bring pattern recognition from 17+ years of strategy work, so you can find the one that resonates with you. You leave with a 90-day Game Plan and my templates, that's about 21 hours, by my estimate, that you don't spend building it yourself.
 
-**What it costs:** $225 for 90 minutes
+**What it costs:** $750 CAD
 
-**What it's NOT:** Cookie-cutter advice or prescriptive "do this" answers. I help you think through your situation—the implementation is yours.
+**What it's NOT:** Cookie-cutter advice or prescriptive "do this" answers. I help you think through your situation, the implementation is yours.
 
 **Perfect for:**
 - Applying the frameworks to your specific situation
@@ -2153,9 +2153,9 @@ Yes! While the resource is always free, I offer **"Borrow My Brain"** strategy s
 - Outside perspective from someone who's been there
 - Talking through options (not being told what to do)
 
-**Book a session:** [[Ko-fi shop link](https://bit.ly/borrowmymagicbrain)]
+**Book a session:** [Book Borrow My Brain](https://bit.ly/borrowmymagicbrain)
 
-**Other services?** Not currently. The resource stays free, and I offer strategic sessions for those who want personalized help. That's it for now!
+**Other services?** Not currently. The resource stays free, and Borrow My Brain is how I offer personalized help. That's it for now!
 ---
 
 ## Still Have Questions?
