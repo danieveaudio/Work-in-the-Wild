@@ -2153,7 +2153,7 @@ Yes! While the resource is always free, I offer **Borrow My Brain**, business st
 - Outside perspective from someone who's been there
 - Talking through options (not being told what to do)
 
-**Book a session:** [Book Borrow My Brain](https://bit.ly/borrowmymagicbrain)
+**Book a session:** [Book Borrow My Brain](https://bit.ly/PayForMyBrain)
 
 **Other services?** Not currently. The resource stays free, and Borrow My Brain is how I offer personalized help. That's it for now!
 ---
